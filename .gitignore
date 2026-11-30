@@ -29,4 +29,5 @@ build/
 # Logs
 logs/
 *.log
-ci2.yml
+
+workflows/ci2.yml
